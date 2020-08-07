@@ -57,6 +57,26 @@ what happens in variables other than feature ones
 ![image](https://user-images.githubusercontent.com/44000865/89690471-2f124d00-d924-11ea-9c91-04aa69a9813f.png)
 
 
+# Exploratory analysis: bivariate analysis
+3 categories are observed here. 1. In some posts the page likes are high, and comments are also high.  2. Page likes are high, but comments are low. 3. Very few posts are having few likes but more comments. 
+
+![image](https://user-images.githubusercontent.com/44000865/89690777-f32bb780-d924-11ea-874c-0a209c21ad95.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89690923-51f13100-d925-11ea-8c8b-77c55cc2301a.png)
+
+It is surprising to see here when page check-ins are low in number, we have observed high comments. 
+
+![image](https://user-images.githubusercontent.com/44000865/89690984-78af6780-d925-11ea-9a60-11b67ce2cea5.png)
+
+No patterns here. Very few posts have higher comments with more page talking about or page engagement. Many posts have few comments but higher engagements. 
+
+![image](https://user-images.githubusercontent.com/44000865/89691054-a4325200-d925-11ea-871d-28f15d4ba254.png)
+
+Page category between 0 to 50 have more comments generated on posts. 
+
+
+
+
 
 
 
