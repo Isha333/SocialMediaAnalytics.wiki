@@ -72,28 +72,85 @@ No patterns here. Very few posts have higher comments with more page talking abo
 
 ![image](https://user-images.githubusercontent.com/44000865/89691054-a4325200-d925-11ea-871d-28f15d4ba254.png)
 
-Page category between 0 to 50 have more comments generated on posts. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Page category between 0 to 50 have more comments generated on posts.
  
+![image](https://user-images.githubusercontent.com/44000865/89691270-20c53080-d926-11ea-8a6c-5baa9ba95fb3.png)
 
- 
- 
-Details of features and variable type  
- 
+This gives a noticeably clear picture that lengthy post does not get more attention. As small posts are generating more comments. 
+
+![image](https://user-images.githubusercontent.com/44000865/89691338-59650a00-d926-11ea-9a13-d1c6e739b0ad.png)
+
+3 types of posts are present here. 1. Posts with low post share count and high comment volumes. 2. Both high comment volume and higher post share count. 3. More post share counts but few comments. 
+
+![image](https://user-images.githubusercontent.com/44000865/89691394-81ed0400-d926-11ea-9b31-df11058ed045.png)
+
+Initial 30 hours after the post generates more comments. The recent the better. 
+
+![image](https://user-images.githubusercontent.com/44000865/89691490-ad6fee80-d926-11ea-843e-758d95792db3.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89691549-ced0da80-d926-11ea-8345-71df0c524e2a.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89691668-22dbbf00-d927-11ea-9545-08ba87806f9a.png)
+
+Mostly two kind of posts. Some posts have maximum comments on the day it is posted, and other type has more comments after 3 days (final comments).
+
+![image](https://user-images.githubusercontent.com/44000865/89692389-296b3600-d929-11ea-902b-f6cca4b95d19.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89692562-adbdb900-d929-11ea-965d-67d32fc9b7ed.png)
+
+Second day has a slow growth in comments but its nowhere correlated to final day comments. As we can see on Y axis posts with more comments on final day but 0 comments on second day. 
+
+![image](https://user-images.githubusercontent.com/44000865/89692658-efe6fa80-d929-11ea-8fe6-b58331a0e823.png)
+
+Comments on 3rd day have better correlation with final comments than other days. Few posts in right have more comments on final day but comparatively less, total comments.
+
+![image](https://user-images.githubusercontent.com/44000865/89692757-363c5980-d92a-11ea-861c-247723a2ecd0.png)
+
+
+A comparison of net growth of comments between day 2 and 3 show how few posts(0 to -1000 on X axis) have generated more comments on 3rd day with respect to day 2 and many of the posts actually have generated more comments on day 2 than day 3.
+
+![image](https://user-images.githubusercontent.com/44000865/89692847-65eb6180-d92a-11ea-8279-220684e54e97.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89692886-80bdd600-d92a-11ea-8b3a-859a85e5d97d.png)
+
+
+# Exploratory analysis: Outlier treatment 
+Outliers can drastically bias predictions but declaring an observation as an outlier based on a just one (rather unimportant) feature could lead to unrealistic inferences. So, we have collectively considered the features (X’s) using Cook’s Distance.
+Only 142 observations out of 32759 found to be outliers. We are deleting them before the Linear regression model creation. 
+
+![image](https://user-images.githubusercontent.com/44000865/89692943-b5ca2880-d92a-11ea-8149-80deab82e4ba.png)
+
+
+# Insights from exploratory data analysis 
+From this analysis here we have 3 important aspects that we are considering predicting the comments per post, Page engagement, post details and time by hour and weekday.
+Page: 
+It is observed that, many posts with higher Page likes are generating more comments, although there are exceptions. Post with higher page likes but extremely low comments.
+Page category between 0 to 50, particularly these category pages have more comments. Pages with low page check ins shows higher comments. 
+It is quite surprising that higher page engagement (page talking about) do not always ensures higher comments, as in our analysis we saw few posts have higher engagement and higher comments. 
+Post: 
+A lengthy post does not get user attention, as our analysis shows few comments generated or such post. The shorter the better. 
+The higher the post share count, the greater the comments count. There was a growth, with few exceptions, where more share has not received more comments. 
+Time: 
+Initial 6 hours after the post published generated more comments and 1st two days or 48 hours are crucial to generate more than 60% of comments of a post. 
+As maximum posts are published on Tuesday and Wednesday, it is observed that by Wednesday, Thursday, and Friday they generate maximum comments respectively. 
+
+# Model building
+
+In this report we will discuss various models and their performance. 
+We have a data preprocessed data set. These are the total 42 variables in our data set.ID and “Post promotion status” is deleted. “Base time interval” is the new derived variable and “Comments” is our target variable.
+### All variables of our data set.
+
+
+
+
+
+
+
+
+
 
 
 
