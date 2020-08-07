@@ -143,6 +143,87 @@ In this report we will discuss various models and their performance.
 We have a data preprocessed data set. These are the total 42 variables in our data set.ID and “Post promotion status” is deleted. “Base time interval” is the new derived variable and “Comments” is our target variable.
 ### All variables of our data set.
 
+![image](https://user-images.githubusercontent.com/44000865/89694873-aef1e480-d92f-11ea-8e6f-240b82ccebb9.png)
+
+# Multiple linear regression model 
+Linear regression is a quite simple approach for supervised learning. Linear regression is a useful tool for predicting a quantitative response.
+The total data set has been split into 70% training set and 30% test set. We are going build this model on training data then we will validate the model fit with test data or unseen data for the model. This will help us know how well the model can predict.
+
+### First linear regression model with all predictor variables.
+
+![image](https://user-images.githubusercontent.com/44000865/89695029-3a6b7580-d930-11ea-81aa-dd4093adbdbd.png)
+
+This model has been verified with Variance Inflation Factor, which confirms the presence of multicollinearity. 
+PCA is a dimension reduction technique, which can be used to improve this model by reducing dimensions and removing multicollinearity. 
+
+# Principal component analysis
+
+Multiple R square value is below 50% it means it is an extremely poor model. Only 43.64% of variability in Facebook comment volume is explained by predictors of this model. 
+To improve this model and to find most significant variables in this model we are using PCA. 
+
+![image](https://user-images.githubusercontent.com/44000865/89695133-8cac9680-d930-11ea-8f9a-5253fe26f391.png)
+
+To implement PCA, all categorical variables in predictor (X’s) are converted to numerical data and as per scree plot 9 factors, “Varimax” rotation are selected. 
+
+![image](https://user-images.githubusercontent.com/44000865/89695248-e745f280-d930-11ea-8fee-099a6daf5c28.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89695284-0c3a6580-d931-11ea-84b6-995d96acaed7.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89695333-39871380-d931-11ea-8afd-65b539d69018.png)
+
+Now two especially important assumption for linear regression that residuals should be normally distributed. It’s clearly visible in the density plot of the residuals are not normally distributed. 
+Second most important assumption is the variance in residuals should be constant or homoscedastic in nature. There should not be any pattern in predicted values. But there is pattern in fitted value and residuals. 
+
+![image](https://user-images.githubusercontent.com/44000865/89695369-64716780-d931-11ea-9e24-0df12986af26.png)
+
+
+Nonlinear algorithms may perform better than linear models. So, implementing random forest model and gradient boosting model. 
+For these models we will use entire data set including outliers present. 
+
+# Random forest model 
+
+Random forests are a modification of bagging that builds a large collection of de-correlated trees and have become an immensely popular “out-of-the-box” learning algorithm that enjoys good predictive performance. Bagging trees introduces a random component into the tree building process that reduces the variance of a single tree’s prediction and improves predictive performance.
+
+![image](https://user-images.githubusercontent.com/44000865/89695466-bca86980-d931-11ea-8924-1c0957624798.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89695518-e6619080-d931-11ea-8419-19e44f76404a.png)
+
+
+# Tuned random forest model 
+
+![image](https://user-images.githubusercontent.com/44000865/89695610-40faec80-d932-11ea-9c98-d3907bd84579.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89695650-6687f600-d932-11ea-9491-2cffbd0f257e.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89695680-7e5f7a00-d932-11ea-9546-fe073b70898b.png)
+
+# Variable importance of random forest model 
+
+![image](https://user-images.githubusercontent.com/44000865/89695758-bc5c9e00-d932-11ea-9a3e-e3f6289bacc0.png)
+
+# Gradient boosting machine
+
+Gradient boosted machines (GBMs) are an extremely popular machine learning algorithm. Whereas random forests build an ensemble of deep independent trees, GBMs build an ensemble of shallow and weak successive trees with each tree learning and improving on the previous. The main idea of boosting is to add new models to the ensemble sequentially. At each iteration, a new week, base-learner model is trained with respect to the error of the whole ensemble learnt so far.
+
+![image](https://user-images.githubusercontent.com/44000865/89695851-270dd980-d933-11ea-9d71-d3fd258cb495.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
