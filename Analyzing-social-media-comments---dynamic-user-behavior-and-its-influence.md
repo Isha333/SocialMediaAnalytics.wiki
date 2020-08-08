@@ -248,10 +248,15 @@ Crucial post activity is post sharing.
 # Recommendations for business 
 
 1.According to Facebook global engagement index, most active hours are 7AM to 5PM and Tuesday to Thursday are the most active weekdays. 
+
 2.We need to post hour user generated content during these periods of time 7 AM to 5 PM to get a maximum Facebook reach, because more users will be online during this period. Our analysis says that initial hours of posting are crucial. 
+
 3.We need to post between Tuesday to Thursday as it shows most active days as per global engagement index also our analysis says our maximum posts are posted on Tuesday and Wednesday. 
+
 4.Initial 2 days after post is published, we get more comments, after that it has been observed a decrease. So, we can start a chain of user generated content(posts) in every two days for one specific message or advertisement about product or service we want to publish on Facebook to get a continuous page engagement. 
+
 5.Although we do not have much details of content of our posts in the data set. But it is advisable to use more image or short video contents for advertisement. Our analysis shows lengthy post does not get more comments, because it does not get more attention. We found post sharing is an especially important activity for more reach of different individuals and generating comments. 
+
 6.To encourage post share by users we can keep some rewards for our Facebook page members. 
 
 
