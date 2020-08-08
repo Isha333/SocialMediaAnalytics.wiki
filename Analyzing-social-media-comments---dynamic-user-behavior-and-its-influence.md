@@ -209,6 +209,54 @@ Gradient boosted machines (GBMs) are an extremely popular machine learning algor
 
 ![image](https://user-images.githubusercontent.com/44000865/89695851-270dd980-d933-11ea-9d71-d3fd258cb495.png)
 
+![image](https://user-images.githubusercontent.com/44000865/89717487-b4553a80-d9d4-11ea-81fe-f54cd25b8857.png)
+
+
+![image](https://user-images.githubusercontent.com/44000865/89717622-f8950a80-d9d5-11ea-89fb-c22a2e1d11b0.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89717651-41e55a00-d9d6-11ea-91e6-475e879f2f19.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89717751-05662e00-d9d7-11ea-919a-9bc940c6d4dc.png)
+
+# Feature importance by GBM
+
+![image](https://user-images.githubusercontent.com/44000865/89717787-64c43e00-d9d7-11ea-9f39-43c63cc6f698.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89717820-a228cb80-d9d7-11ea-987f-9ad0d5dc9d65.png)
+
+# All model comparisons 
+
+![image](https://user-images.githubusercontent.com/44000865/89717849-e74cfd80-d9d7-11ea-8488-6ba7ff2360c9.png)
+
+![image](https://user-images.githubusercontent.com/44000865/89717859-0cda0700-d9d8-11ea-8cf9-72c710ba30e8.png)
+
+
+
+
+### Insights from top model 
+Top 6 variables according to model 4 tuned random forest model excluding derived feature variables, are as follows:
+Base time, Base time intervals, Post share count, CC2, CC4, CC5.  
+This indicates time of posting and post shares are important factors that influence the number of generated comments. 
+
+# Insights from analysis 
+To generate more comments for any user generated contents, these are important:
+Crucial days are 1st two days after the post is published. 
+Crucial hours are initial 24 hours after the post is published. 
+Crucial weekdays are Tuesday and Wednesday. 
+Crucial post activity is post sharing. 
+
+# Recommendations for business 
+
+1.According to Facebook global engagement index, most active hours are 7AM to 5PM and Tuesday to Thursday are the most active weekdays. 
+2.We need to post hour user generated content during these periods of time 7 AM to 5 PM to get a maximum Facebook reach, because more users will be online during this period. Our analysis says that initial hours of posting are crucial. 
+3.We need to post between Tuesday to Thursday as it shows most active days as per global engagement index also our analysis says our maximum posts are posted on Tuesday and Wednesday. 
+4.Initial 2 days after post is published, we get more comments, after that it has been observed a decrease. So, we can start a chain of user generated content(posts) in every two days for one specific message or advertisement about product or service we want to publish on Facebook to get a continuous page engagement. 
+5.Although we do not have much details of content of our posts in the data set. But it is advisable to use more image or short video contents for advertisement. Our analysis shows lengthy post does not get more comments, because it does not get more attention. We found post sharing is an especially important activity for more reach of different individuals and generating comments. 
+6.To encourage post share by users we can keep some rewards for our Facebook page members. 
+
+
+
+
 
 
 
